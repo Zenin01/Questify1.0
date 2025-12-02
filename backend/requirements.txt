@@ -1,0 +1,18 @@
+Django>=4.2.16,<5.0
+djangorestframework==3.14.0
+django-cors-headers==4.3.1
+djangorestframework-simplejwt==5.3.0
+django-allauth==65.13.1
+channels==4.0.0
+channels-redis==4.1.0
+python-dotenv==1.0.0
+Pillow>=9.0.0
+django-filter==23.5
+requests==2.31.0
+# Optional: Uncomment for PostgreSQL support
+# psycopg2-binary==2.9.9
+# Optional: Uncomment for Redis support
+# redis==5.0.1
+# Optional: Uncomment for Celery task queue
+# celery==5.3.4
+
